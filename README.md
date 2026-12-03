@@ -1,6 +1,7 @@
 # 👗 Women's Clothing Sales Performance Dashboard
 
 An interactive data analysis project built using **Microsoft Excel** to evaluate sales performance, revenue distribution, and product demand across multiple retail branches.
+![WOMEN'S CLOTHING DASHBOARD](اسم-ملف-الصورة-في-المستودع.jpg)
 
 ---
 
